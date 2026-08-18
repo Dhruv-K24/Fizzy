@@ -3,9 +3,10 @@ node_modules
 .pnp
 .pnp.js
 
-# Production build
+# Production build & cache
 dist
 build
+.vite
 
 # Environment variables
 .env
